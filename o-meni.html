@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NT23 Media - O meni</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-wrap">
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-outline.png" alt="NT23 Media logo">
+      </a>
+      <button id="meni-dugme">MENI</button>
+      <nav id="glavna-navigacija">
+        <ul>
+          <li><a href="index.html">Početna</a></li>
+          <li><a href="galerija.html">Galerija</a></li>
+          <li><a href="pre-posle.html">Pre i posle</a></li>
+          <li><a href="o-meni.html">O meni</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="glavni-sadrzaj">
+    <h2>O meni</h2>
+    <!-- flex red, tekst i slika se lome u kolonu na malom ekranu -->
+    <div class="o-meni-sadrzaj">
+      <div class="o-meni-tekst">
+        <p>Zdravo, ja sam <strong>Nikola Trailović</strong>, fotograf pod imenom <em>NT23 Media</em>. Fotografijom se bavim iz zadovoljstva, a svoje radove redovno objavljujem na Instagramu.</p>
+
+        <blockquote>Najbolja fotografija je ona koju napraviš kad ne razmišljaš previše, nego samo osetiš trenutak.</blockquote>
+
+        <p>Najviše volim da fotografišem <u>portrete i automobile</u>, ali se rado prihvatam event fotografije. Poseban deo posla mi je <a href="pre-posle.html">obrada fotografija</a>, gde raw sliku pretvaram u finalnu sliku.</p>
+        <br>
+
+        <h3>Oprema koju koristim</h3>
+        <ol class="oprema-lista">
+          <li>Sony A7IV</li>
+          <li>Sigma f2.8 objektiv 24-70mm</li>
+          <li>Godox profesionalna rasveta</li>
+          <li>Profesionalni softver za editovanje fotografija</li>
+        </ol>
+      </div>
+
+      <!-- slika je link ka instagram objavi, otvara se u novom prozoru preko main.js -->
+      <div class="o-meni-slika">
+        <a href="https://www.instagram.com/p/DZDTV8msnlK/" class="instagram-link" target="_blank">
+          <img src="img/apsolventsko.jpg" alt="Apsolventska fotografija, link ka Instagramu">
+        </a>
+        <p style="text-align:center; margin-top:8px; font-size:14px;">Klikni na sliku za odlazak na Instagram</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-linkovi">
+      <a href="index.html">Početna</a>
+      <a href="galerija.html">Galerija</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="https://www.instagram.com/nt23media/" class="instagram-link" target="_blank">Instagram</a>
+    </div>
+    <p>NT23 Media &copy; <span id="godina"></span></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

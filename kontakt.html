@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NT23 Media - Kontakt</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-wrap">
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-outline.png" alt="NT23 Media logo">
+      </a>
+      <button id="meni-dugme">MENI</button>
+      <nav id="glavna-navigacija">
+        <ul>
+          <li><a href="index.html">Početna</a></li>
+          <li><a href="galerija.html">Galerija</a></li>
+          <li><a href="pre-posle.html">Pre i posle</a></li>
+          <li><a href="o-meni.html">O meni</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>Kontakt</h2>
+    <p>Popuni formu ispod za rezervaciju termina ili bilo kakvo pitanje.</p>
+    <br>
+
+    <!-- novalidate jer validaciju radim ručno u forma.js -->
+    <form id="kontakt-forma" novalidate>
+      <div class="form-red">
+        <label for="ime">Ime i prezime</label>
+        <input type="text" id="ime" name="ime">
+        <!-- poruke o grešci su sakrivene u css, forma.js ih prikazuje po potrebi -->
+        <span class="greska" id="greska-ime">Molim unesi ime i prezime.</span>
+      </div>
+
+      <div class="form-red">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+        <span class="greska" id="greska-email">Unesi ispravnu email adresu.</span>
+      </div>
+
+      <!-- telefon nije obavezan, nema proveru u skripti -->
+      <div class="form-red">
+        <label for="telefon">Telefon (opciono)</label>
+        <input type="tel" id="telefon" name="telefon">
+      </div>
+
+      <div class="form-red">
+        <label for="usluga">Tip usluge</label>
+        <select id="usluga" name="usluga">
+          <option value="">Izaberi uslugu</option>
+          <option value="portret">Portret fotografija</option>
+          <option value="vencanje">Venčanje</option>
+          <option value="automotive">Automotive</option>
+          <option value="event">Event</option>
+        </select>
+        <span class="greska" id="greska-usluga">Molim izaberi tip usluge.</span>
+      </div>
+
+      <!-- min atribut za datum se postavlja iz forma.js na današnji dan -->
+      <div class="form-red">
+        <label for="datum">Željeni datum</label>
+        <input type="date" id="datum" name="datum">
+        <span class="greska" id="greska-datum">Izaberi datum koji nije u prošlosti.</span>
+      </div>
+
+      <div class="form-red">
+        <label for="poruka">Poruka</label>
+        <textarea id="poruka" name="poruka"></textarea>
+      </div>
+
+      <div class="form-red checkbox-red">
+        <input type="checkbox" id="slaganje" name="slaganje">
+        <label for="slaganje" style="margin-bottom:0;">Slažem se sa obradom mojih podataka</label>
+      </div>
+      <span class="greska" id="greska-slaganje">Moraš se složiti sa obradom podataka.</span>
+
+      <button type="submit" class="dugme" style="background-color:#111111; color:#ffffff; margin-top:15px;">Pošalji poruku</button>
+    </form>
+
+    <!-- prikazuje se tek posle uspešne validacije, forma.js menja display -->
+    <div id="poruka-uspeh">Hvala na poruci! Bićeš preusmeren na početnu stranicu.</div>
+  </section>
+
+  <footer>
+    <div class="footer-linkovi">
+      <a href="index.html">Početna</a>
+      <a href="galerija.html">Galerija</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="https://www.instagram.com/nt23media/" class="instagram-link" target="_blank">Instagram</a>
+    </div>
+    <p>NT23 Media &copy; <span id="godina"></span></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/forma.js"></script>
+</body>
+</html>

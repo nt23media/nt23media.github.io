@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NT23 Media - Početna</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- header sa logom i navigacijom, isti na svim stranicama -->
+  <header>
+    <div class="header-wrap">
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-outline.png" alt="NT23 Media logo">
+      </a>
+      <!-- dugme se vidi samo na malim ekranima, otvara meni preko main.js -->
+      <button id="meni-dugme">MENI</button>
+      <nav id="glavna-navigacija">
+        <ul>
+          <li><a href="index.html">Početna</a></li>
+          <li><a href="galerija.html">Galerija</a></li>
+          <li><a href="pre-posle.html">Pre i posle</a></li>
+          <li><a href="o-meni.html">O meni</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- glavni naslov sa kratkim opisom i dugmićima -->
+  <section class="hero">
+    <h1>NT23 Media</h1>
+    <p>Zovem se Nikola i bavim se <em>fotografijom</em>. Kroz objektiv beležim trenutke koji se <span class="naglaseno">ne ponavljaju</span>.</p>
+    <a href="https://www.instagram.com/nt23media/" class="dugme instagram-link" target="_blank">Prati me na Instagramu</a>
+    <a href="galerija.html" class="dugme dugme-outline">Pogledaj galeriju</a>
+  </section>
+
+  <!-- slideshow sa par izdvojenih slika, logiku vodi slideshow.js -->
+  <section class="izdvojeno">
+    <h2>Izdvojeno</h2>
+    <div class="slideshow-okvir">
+      <img id="slideshow-slika" src="img/automobil-edit.JPG" alt="Automobil u zalasku sunca">
+    </div>
+    <div class="slideshow-dugmici">
+      <button id="dugme-prethodno">Prethodna</button>
+      <button id="dugme-sledece">Sledeća</button>
+    </div>
+    <!-- ovde se ubacuju tačkice skriptom, prazno po defaultu -->
+    <div class="slideshow-tacke"></div>
+  </section>
+
+  <section>
+    <h2>Usluge</h2>
+    <ul class="usluge-lista">
+      <li>
+        <h3>Portret fotografija</h3>
+        <p>Individualne i porodične fotografije u studiju ili na otvorenom.</p>
+      </li>
+      <li>
+        <h3>Venčanja i proslave</h3>
+        <p>Beleženje najvažnijih trenutaka bez upadanja u oči.</p>
+      </li>
+      <li>
+        <h3>Automotive fotografija</h3>
+        <p>Fotografisanje automobila, od studijskih snimaka do akcionih kadrova na putu.</p>
+      </li>
+      <li>
+        <h3>Obrada fotografija</h3>
+        <p>Profesionalna obrada i retuš, pogledajte primere <a href="pre-posle.html">pre i posle</a>.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- footer isti na svim stranicama, godina se upisuje preko main.js -->
+  <footer>
+    <div class="footer-linkovi">
+      <a href="index.html">Početna</a>
+      <a href="galerija.html">Galerija</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="https://www.instagram.com/nt23media/" class="instagram-link" target="_blank">Instagram</a>
+    </div>
+    <p>NT23 Media &copy; <span id="godina"></span></p>
+  </footer>
+
+  <!-- main.js mora prvi, slideshow.js koristi samo na ovoj stranici -->
+  <script src="js/main.js"></script>
+  <script src="js/slideshow.js"></script>
+</body>
+</html>

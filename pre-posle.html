@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NT23 Media - Pre i posle</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-wrap">
+      <a href="index.html" class="logo-link">
+        <img src="img/logo-outline.png" alt="NT23 Media logo">
+      </a>
+      <button id="meni-dugme">MENI</button>
+      <nav id="glavna-navigacija">
+        <ul>
+          <li><a href="index.html">Početna</a></li>
+          <li><a href="galerija.html">Galerija</a></li>
+          <li><a href="pre-posle.html">Pre i posle</a></li>
+          <li><a href="o-meni.html">O meni</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <h2>Pre i posle obrade</h2>
+    <p class="pre-posle-uvod">Ovde možeš videti razliku između <strong>raw</strong> fotografije direktno iz fotoaparata i <strong>sređene</strong> verzije posle obrade. Pomeraj klizač levo i desno da vidiš razliku.</p>
+    <br>
+
+    <!-- svaka kartica ima svoj raw i sređeni par slika, slider.js radi isto za sve -->
+    <div class="slider-kartica">
+      <h3>Automobil</h3>
+      <div class="slider-okvir">
+        <!-- raw slika je pozadina, sređena je preko nje sa clip-path -->
+        <img src="img/automobil-raw.jpeg" alt="Raw fotografija automobila">
+        <div class="slika-posle">
+          <img src="img/automobil-edit.JPG" alt="Sređena fotografija automobila">
+        </div>
+        <div class="slider-linija"></div>
+      </div>
+      <!-- range input pomera granicu između raw i sređene slike -->
+      <input type="range" min="0" max="100" value="50" class="slider-kontrola">
+      <div class="slider-oznake">
+        <span>RAW</span>
+        <span>SREĐENO</span>
+      </div>
+    </div>
+
+    <div class="slider-kartica">
+      <h3>Portret</h3>
+      <div class="slider-okvir">
+        <img src="img/portret-raw.jpg" alt="Raw fotografija portreta">
+        <div class="slika-posle">
+          <img src="img/portret-edit.JPG" alt="Sređena fotografija portreta">
+        </div>
+        <div class="slider-linija"></div>
+      </div>
+      <input type="range" min="0" max="100" value="50" class="slider-kontrola">
+      <div class="slider-oznake">
+        <span>RAW</span>
+        <span>SREĐENO</span>
+      </div>
+    </div>
+
+    <div class="slider-kartica">
+      <h3>Grad</h3>
+      <div class="slider-okvir">
+        <img src="img/grad-raw.jpeg" alt="Raw fotografija grada">
+        <div class="slika-posle">
+          <img src="img/grad-edit.jpeg" alt="Sređena fotografija grada">
+        </div>
+        <div class="slider-linija"></div>
+      </div>
+      <input type="range" min="0" max="100" value="50" class="slider-kontrola">
+      <div class="slider-oznake">
+        <span>RAW</span>
+        <span>SREĐENO</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-linkovi">
+      <a href="index.html">Početna</a>
+      <a href="galerija.html">Galerija</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="https://www.instagram.com/nt23media/" class="instagram-link" target="_blank">Instagram</a>
+    </div>
+    <p>NT23 Media &copy; <span id="godina"></span></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/slider.js"></script>
+</body>
+</html>
